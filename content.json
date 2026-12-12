@@ -1,0 +1,16 @@
+{
+	"format": 1,
+	"sbcs": [
+		{
+			"id": "weekend_special",
+			"name": "Weekend Special",
+			"required_count": 3,
+			"min_sbc_value": 600,
+			"min_rarity": "Common",
+			"reward_type": "pick",
+			"weights": { "Epic": 80, "Legendary": 20 },
+			"pick_count": 2,
+			"repeatable": false
+		}
+	]
+}
